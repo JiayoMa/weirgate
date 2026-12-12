@@ -1,0 +1,43 @@
+# 运行时产物
+.weirgate/
+work/
+logs/
+*.log
+*.pid
+
+# 登录态与浏览器数据：等同密码，绝不入库
+chrome_profile/
+**/chrome_profile/
+cookies.txt
+cookie.txt
+*.cookie
+
+# 上游（运行时克隆，不属于本仓库）
+universal-web-api/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.venv-*/
+venv/
+
+# 环境与配置
+.env
+.env.local
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
+
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+state.json
+gateway.token
